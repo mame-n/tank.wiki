@@ -1,7 +1,6 @@
 ここにはRaspberryPIのTIPSを書いていく。
 
-* ファイル転送
+* ファイル転送はsftpを使う。
 
-sftp
 
 
